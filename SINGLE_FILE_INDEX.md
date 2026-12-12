@@ -1,9 +1,8 @@
 # 单文件下载索引（SINGLE_FILE_INDEX）
 
 > 每个型号一个 `single-<型号>` Release，内含该型号全部固件的**单文件**（不打包），按型号直接下载。
-> 整包 zip 仍保留在 `2026-09-20`（全量基线）、`2026-11-01`（增量）与 `2026-11-29`（增量）三个 Release，两种方式并存。
-> 共 **266 个型号 / 4228 个固件 / 38.68 GB**（型号按固件文件名前缀归并，如 `JIKEAP_AP243P_MT7621_...` → `AP243P`）。
-> 对应 **4208 个单文件资产**（20 个历史命名差异按同一固件合并，详见 README）。
+> 整包 zip 保留在 `2026-09-20`（全量基线）与 `2026-11-01` / `2026-11-29` / `2026-12-12`（增量）各 Release，两种方式并存。
+> 共 **266 个型号 / 4333 个固件 / 39.77 GB**（型号按固件文件名前缀归并，如 `JIKEAP_AP243P_MT7621_...` → `AP243P`）。
 
 ## 用法
 
@@ -75,120 +74,119 @@
 | XD102 | [single-xd102](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xd102) | 17 | 112.0 |
 | XD1202G | [single-xd1202g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xd1202g) | 17 | 165.9 |
 
-## 集客无线AP_QCA_ARM（30 个型号 / 663 个文件 / 9023 MB）
+## 集客无线AP_QCA_ARM（30 个型号 / 695 个文件 / 9490 MB）
 
 | 型号 | 单文件 Release | 文件数 | 体积 MB |
 |---|---|---:|---:|
-| AP268F-H | [single-ap268f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap268f-h) | 18 | 237.0 |
-| AP268F-IOT | [single-ap268f-iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap268f-iot) | 16 | 208.4 |
-| AP285KY-H | [single-ap285ky-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap285ky-h) | 16 | 206.8 |
-| AP320KY-H | [single-ap320ky-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320ky-h) | 18 | 235.9 |
-| AP320KYRUS | [single-ap320kyrus](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320kyrus) | 16 | 209.8 |
-| AP320YRUS | [single-ap320yrus](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320yrus) | 15 | 195.6 |
-| AX1801-MESH | [single-ax1801-mesh](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1801-mesh) | 15 | 222.7 |
-| AX2030A | [single-ax2030a](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2030a) | 17 | 228.7 |
-| AX2034W | [single-ax2034w](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2034w) | 15 | 207.1 |
-| AX3000F | [single-ax3000f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000f) | 18 | 248.5 |
-| AX3000F-SFP | [single-ax3000f-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000f-sfp) | 15 | 207.0 |
-| AX3000FY | [single-ax3000fy](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000fy) | 17 | 235.2 |
-| AX3000X | [single-ax3000x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000x) | 14 | 186.9 |
-| AX3001-MESH | [single-ax3001-mesh](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3001-mesh) | 15 | 234.9 |
-| AX3025Y | [single-ax3025y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3025y) | 20 | 307.7 |
-| AX3050KY | [single-ax3050ky](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3050ky) | 18 | 233.7 |
-| AX5400KY | [single-ax5400ky](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax5400ky) | 16 | 223.0 |
-| AX5425Y-3-RU | [single-ax5425y-3-ru](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax5425y-3-ru) | 15 | 209.7 |
-| AX8300A-SFP | [single-ax8300a-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8300a-sfp) | 33 | 458.8 |
-| AX8301L | [single-ax8301l](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8301l) | 15 | 206.9 |
-| AX8325Q-SFP | [single-ax8325q-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8325q-sfp) | 16 | 251.1 |
-| AX8540Q-3 | [single-ax8540q-3](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8540q-3) | 16 | 221.3 |
-| B3000 | [single-b3000](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-b3000) | 17 | 215.7 |
-| CM520 | [single-cm520](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-cm520) | 47 | 659.9 |
-| EA1303 | [single-ea1303](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ea1303) | 16 | 222.6 |
+| AP268F-H | [single-ap268f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap268f-h) | 19 | 250.1 |
+| AP268F-IOT | [single-ap268f-iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap268f-iot) | 17 | 221.5 |
+| AP285KY-H | [single-ap285ky-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap285ky-h) | 17 | 219.7 |
+| AP320KY-H | [single-ap320ky-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320ky-h) | 19 | 249.1 |
+| AP320KYRUS | [single-ap320kyrus](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320kyrus) | 17 | 223.0 |
+| AP320YRUS | [single-ap320yrus](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320yrus) | 16 | 208.8 |
+| AX1801-MESH | [single-ax1801-mesh](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1801-mesh) | 16 | 238.5 |
+| AX2030A | [single-ax2030a](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2030a) | 18 | 242.9 |
+| AX2034W | [single-ax2034w](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2034w) | 16 | 221.7 |
+| AX3000F | [single-ax3000f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000f) | 19 | 263.0 |
+| AX3000F-SFP | [single-ax3000f-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000f-sfp) | 16 | 221.7 |
+| AX3000FY | [single-ax3000fy](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000fy) | 18 | 249.5 |
+| AX3000X | [single-ax3000x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000x) | 15 | 200.5 |
+| AX3001-MESH | [single-ax3001-mesh](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3001-mesh) | 16 | 251.4 |
+| AX3025Y | [single-ax3025y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3025y) | 21 | 323.8 |
+| AX3050KY | [single-ax3050ky](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3050ky) | 19 | 246.7 |
+| AX5400KY | [single-ax5400ky](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax5400ky) | 17 | 237.6 |
+| AX5425Y-3-RU | [single-ax5425y-3-ru](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax5425y-3-ru) | 16 | 225.1 |
+| AX8300A-SFP | [single-ax8300a-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8300a-sfp) | 35 | 488.1 |
+| AX8301L | [single-ax8301l](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8301l) | 16 | 221.5 |
+| AX8325Q-SFP | [single-ax8325q-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8325q-sfp) | 17 | 267.6 |
+| AX8540Q-3 | [single-ax8540q-3](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8540q-3) | 17 | 235.9 |
+| B3000 | [single-b3000](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-b3000) | 18 | 228.5 |
+| CM520 | [single-cm520](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-cm520) | 49 | 698.0 |
+| EA1303 | [single-ea1303](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ea1303) | 17 | 237.4 |
 | MISC | [single-misc](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-misc) | 119 | 1553.2 |
-| N3000 | [single-n3000](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-n3000) | 20 | 271.0 |
-| WIA3600 | [single-wia3600](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wia3600) | 18 | 237.6 |
-| WP963 | [single-wp963](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wp963) | 20 | 245.8 |
-| WP973 | [single-wp973](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wp973) | 32 | 440.4 |
+| N3000 | [single-n3000](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-n3000) | 21 | 284.9 |
+| WIA3600 | [single-wia3600](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wia3600) | 19 | 251.9 |
+| WP963 | [single-wp963](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wp963) | 21 | 258.2 |
+| WP973 | [single-wp973](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wp973) | 34 | 469.9 |
 
-## 集客无线AP_MTK（24 个型号 / 510 个文件 / 3287 MB）
+## 集客无线AP_MTK（24 个型号 / 527 个文件 / 3404 MB）
 
 | 型号 | 单文件 Release | 文件数 | 体积 MB |
 |---|---|---:|---:|
-| AP210G | [single-ap210g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap210g) | 28 | 164.1 |
-| AP213G | [single-ap213g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap213g) | 25 | 154.2 |
+| AP210G | [single-ap210g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap210g) | 29 | 170.8 |
+| AP213G | [single-ap213g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap213g) | 26 | 160.4 |
 | AP215G | [single-ap215g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap215g) | 1 | 5.3 |
-| AP230EP | [single-ap230ep](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap230ep) | 28 | 186.6 |
-| AP230G | [single-ap230g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap230g) | 25 | 166.9 |
-| AP230IP | [single-ap230ip](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap230ip) | 28 | 186.5 |
-| AP238AN | [single-ap238an](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238an) | 29 | 199.4 |
+| AP230EP | [single-ap230ep](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap230ep) | 29 | 193.6 |
+| AP230G | [single-ap230g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap230g) | 26 | 173.9 |
+| AP230IP | [single-ap230ip](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap230ip) | 29 | 193.5 |
+| AP238AN | [single-ap238an](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238an) | 30 | 206.7 |
 | AP238WN | [single-ap238wn](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238wn) | 8 | 48.7 |
 | AP24 | [single-ap24](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap24) | 23 | 159.6 |
-| AP240P | [single-ap240p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap240p) | 26 | 123.0 |
-| AP242P | [single-ap242p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap242p) | 29 | 203.5 |
-| AP245P | [single-ap245p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap245p) | 21 | 125.6 |
-| AP246HI | [single-ap246hi](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246hi) | 29 | 208.0 |
-| AP246ND | [single-ap246nd](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246nd) | 22 | 163.5 |
-| AP246P | [single-ap246p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246p) | 29 | 232.6 |
-| AP601 | [single-ap601](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap601) | 28 | 135.1 |
+| AP240P | [single-ap240p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap240p) | 27 | 128.2 |
+| AP242P | [single-ap242p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap242p) | 30 | 210.8 |
+| AP245P | [single-ap245p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap245p) | 22 | 132.1 |
+| AP246HI | [single-ap246hi](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246hi) | 30 | 215.5 |
+| AP246ND | [single-ap246nd](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246nd) | 23 | 172.1 |
+| AP246P | [single-ap246p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246p) | 30 | 241.0 |
+| AP601 | [single-ap601](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap601) | 29 | 140.3 |
 | AP602 | [single-ap602](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap602) | 9 | 28.6 |
-| AX1800B | [single-ax1800b](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800b) | 27 | 176.0 |
-| AX1800H | [single-ax1800h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800h) | 27 | 180.0 |
-| AX1800S | [single-ax1800s](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800s) | 27 | 176.0 |
+| AX1800B | [single-ax1800b](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800b) | 28 | 182.5 |
+| AX1800H | [single-ax1800h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800h) | 28 | 186.8 |
+| AX1800S | [single-ax1800s](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800s) | 28 | 182.5 |
 | AX2018FTR | [single-ax2018ftr](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2018ftr) | 6 | 35.8 |
-| AX2020 | [single-ax2020](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2020) | 29 | 188.4 |
+| AX2020 | [single-ax2020](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2020) | 30 | 194.9 |
 | WAP430X | [single-wap430x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-wap430x) | 1 | 10.3 |
 | XB790SF | [single-xb790sf](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xb790sf) | 5 | 29.7 |
 
-## 集客无线AP_MTK_MIPS（21 个型号 / 452 个文件 / 2816 MB）
+## 集客无线AP_MTK_MIPS（20 个型号 / 433 个文件 / 2713 MB）
 
 | 型号 | 单文件 Release | 文件数 | 体积 MB |
 |---|---|---:|---:|
-| AP107IOT | [single-ap107iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap107iot) | 17 | 96.6 |
-| AP110F | [single-ap110f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap110f) | 15 | 74.6 |
-| AP118A | [single-ap118a](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118a) | 16 | 103.2 |
-| AP118F | [single-ap118f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118f) | 38 | 242.5 |
-| AP118Y | [single-ap118y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118y) | 20 | 127.9 |
-| AP212-L | [single-ap212-l](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap212-l) | 15 | 90.2 |
-| AP212G | [single-ap212g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap212g) | 43 | 258.3 |
-| AP216G | [single-ap216g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap216g) | 18 | 123.4 |
-| AP238IOT | [single-ap238iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238iot) | 15 | 116.7 |
-| AP238MQ | [single-ap238mq](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238mq) | 16 | 113.6 |
-| AP240SFP | [single-ap240sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap240sfp) | 16 | 80.0 |
-| AP261F-H | [single-ap261f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap261f-h) | 39 | 230.1 |
-| AX1800FM | [single-ax1800fm](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800fm) | 35 | 219.5 |
-| AX1800IOT | [single-ax1800iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800iot) | 18 | 126.4 |
-| AX2018-GPON | [single-ax2018-gpon](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2018-gpon) | 15 | 94.7 |
-| AX2021 | [single-ax2021](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2021) | 35 | 219.5 |
-| AX2022 | [single-ax2022](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2022) | 20 | 140.5 |
-| AX2022MQ | [single-ax2022mq](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2022mq) | 16 | 101.9 |
-| PAK590055 | [single-pak590055](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-pak590055) | 14 | 84.5 |
-| XB1200G | [single-xb1200g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xb1200g) | 18 | 106.8 |
-| XB8800 | [single-xb8800](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xb8800) | 13 | 65.2 |
+| AP107IOT | [single-ap107iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap107iot) | 18 | 102.6 |
+| AP110F | [single-ap110f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap110f) | 16 | 79.8 |
+| AP118A | [single-ap118a](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118a) | 17 | 110.0 |
+| AP118F | [single-ap118f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118f) | 40 | 256.0 |
+| AP118Y | [single-ap118y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118y) | 21 | 134.6 |
+| AP212-L | [single-ap212-l](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap212-l) | 16 | 96.4 |
+| AP216G | [single-ap216g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap216g) | 19 | 130.5 |
+| AP238IOT | [single-ap238iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238iot) | 16 | 124.7 |
+| AP238MQ | [single-ap238mq](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap238mq) | 17 | 120.8 |
+| AP240SFP | [single-ap240sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap240sfp) | 17 | 85.2 |
+| AP261F-H | [single-ap261f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap261f-h) | 41 | 242.5 |
+| AX1800FM | [single-ax1800fm](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800fm) | 37 | 232.5 |
+| AX1800IOT | [single-ax1800iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800iot) | 19 | 133.7 |
+| AX2018-GPON | [single-ax2018-gpon](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2018-gpon) | 16 | 101.2 |
+| AX2021 | [single-ax2021](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2021) | 37 | 232.5 |
+| AX2022 | [single-ax2022](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2022) | 21 | 147.8 |
+| AX2022MQ | [single-ax2022mq](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2022mq) | 17 | 108.4 |
+| PAK590055 | [single-pak590055](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-pak590055) | 15 | 90.7 |
+| XB1200G | [single-xb1200g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xb1200g) | 19 | 113.0 |
+| XB8800 | [single-xb8800](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-xb8800) | 14 | 70.5 |
 
-## 集客无线AP_QCA_IPQ（20 个型号 / 539 个文件 / 6874 MB）
+## 集客无线AP_QCA_IPQ（20 个型号 / 559 个文件 / 7149 MB）
 
 | 型号 | 单文件 Release | 文件数 | 体积 MB |
 |---|---|---:|---:|
-| AC58U | [single-ac58u](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ac58u) | 54 | 604.2 |
-| ACRH17 | [single-acrh17](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-acrh17) | 56 | 763.3 |
-| AP118L | [single-ap118l](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118l) | 26 | 336.6 |
+| AC58U | [single-ac58u](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ac58u) | 56 | 629.8 |
+| ACRH17 | [single-acrh17](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-acrh17) | 58 | 800.6 |
+| AP118L | [single-ap118l](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap118l) | 27 | 349.8 |
 | AP268IOT | [single-ap268iot](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap268iot) | 2 | 25.9 |
-| AP269X-HG | [single-ap269x-hg](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap269x-hg) | 29 | 375.9 |
-| AP285F-H | [single-ap285f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap285f-h) | 29 | 376.0 |
-| AP320F-H | [single-ap320f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320f-h) | 26 | 336.1 |
-| AP320Y-H | [single-ap320y-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320y-h) | 27 | 349.5 |
-| AP330F-H | [single-ap330f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap330f-h) | 27 | 348.8 |
-| AP386X | [single-ap386x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap386x) | 27 | 349.5 |
-| AX1800F | [single-ax1800f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800f) | 28 | 343.9 |
-| AX1800MI | [single-ax1800mi](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800mi) | 22 | 271.1 |
-| AX1800Y | [single-ax1800y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800y) | 29 | 369.4 |
-| AX2180 | [single-ax2180](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2180) | 27 | 375.4 |
+| AP269X-HG | [single-ap269x-hg](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap269x-hg) | 30 | 389.1 |
+| AP285F-H | [single-ap285f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap285f-h) | 30 | 389.1 |
+| AP320F-H | [single-ap320f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320f-h) | 27 | 349.2 |
+| AP320Y-H | [single-ap320y-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap320y-h) | 28 | 362.6 |
+| AP330F-H | [single-ap330f-h](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap330f-h) | 28 | 361.9 |
+| AP386X | [single-ap386x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap386x) | 28 | 362.6 |
+| AX1800F | [single-ax1800f](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800f) | 29 | 356.0 |
+| AX1800MI | [single-ax1800mi](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800mi) | 23 | 284.3 |
+| AX1800Y | [single-ax1800y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax1800y) | 30 | 382.9 |
+| AX2180 | [single-ax2180](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2180) | 28 | 390.7 |
 | AX3000FQ | [single-ax3000fq](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3000fq) | 2 | 26.7 |
-| AX5RM | [single-ax5rm](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax5rm) | 28 | 341.1 |
-| AX8180X | [single-ax8180x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8180x) | 26 | 327.9 |
-| AX8180Y | [single-ax8180y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8180y) | 26 | 331.7 |
-| AXR3100 | [single-axr3100](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-axr3100) | 21 | 279.6 |
-| HM1800 | [single-hm1800](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-hm1800) | 27 | 341.1 |
+| AX5RM | [single-ax5rm](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax5rm) | 29 | 354.3 |
+| AX8180X | [single-ax8180x](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8180x) | 27 | 341.2 |
+| AX8180Y | [single-ax8180y](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax8180y) | 27 | 345.2 |
+| AXR3100 | [single-axr3100](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-axr3100) | 22 | 293.8 |
+| HM1800 | [single-hm1800](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-hm1800) | 28 | 353.6 |
 
 ## 集客无线网桥_高通（18 个型号 / 18 个文件 / 93 MB）
 
@@ -302,6 +300,17 @@
 | AX3025FMN | [single-ax3025fmn](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax3025fmn) | 8 | 70.4 |
 | FAPM3001 | [single-fapm3001](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-fapm3001) | 14 | 123.0 |
 
+## 集客AP_MTK_MIPS（6 个型号 / 86 个文件 / 569 MB）
+
+| 型号 | 单文件 Release | 文件数 | 体积 MB |
+|---|---|---:|---:|
+| AP1200M-W | [single-ap1200m-w](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap1200m-w) | 5 | 30.9 |
+| AP212G | [single-ap212g](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap212g) | 47 | 283.1 |
+| AP216TV | [single-ap216tv](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap216tv) | 6 | 42.7 |
+| AP243P | [single-ap243p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap243p) | 7 | 51.4 |
+| AP246NND | [single-ap246nnd](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246nnd) | 16 | 128.0 |
+| AX2018-SFP | [single-ax2018-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2018-sfp) | 5 | 32.5 |
+
 ## 集客AP_华为海思LUOFU系列_WIFI6（6 个型号 / 19 个文件 / 244 MB）
 
 | 型号 | 单文件 Release | 文件数 | 体积 MB |
@@ -323,25 +332,15 @@
 | AC7621 | [single-ac7621](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ac7621) | 7 | 29.3 |
 | AC7628 | [single-ac7628](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ac7628) | 7 | 29.1 |
 
-## 集客AP_MTK_MIPS（5 个型号 / 34 个文件 / 250 MB）
+## 集客AP_高通_IPQ系列_WIFI6（5 个型号 / 25 个文件 / 383 MB）
 
 | 型号 | 单文件 Release | 文件数 | 体积 MB |
 |---|---|---:|---:|
-| AP1200M-W | [single-ap1200m-w](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap1200m-w) | 4 | 24.7 |
-| AP216TV | [single-ap216tv](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap216tv) | 5 | 35.6 |
-| AP243P | [single-ap243p](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap243p) | 6 | 44.0 |
-| AP246NND | [single-ap246nnd](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ap246nnd) | 15 | 119.4 |
-| AX2018-SFP | [single-ax2018-sfp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2018-sfp) | 4 | 26.0 |
-
-## 集客AP_高通_IPQ系列_WIFI6（5 个型号 / 22 个文件 / 340 MB）
-
-| 型号 | 单文件 Release | 文件数 | 体积 MB |
-|---|---|---:|---:|
-| AX2034F-GPON | [single-ax2034f-gpon](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2034f-gpon) | 5 | 72.5 |
+| AX2034F-GPON | [single-ax2034f-gpon](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ax2034f-gpon) | 6 | 87.3 |
 | BE18710KY-3XG | [single-be18710ky-3xg](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-be18710ky-3xg) | 1 | 29.1 |
 | BE21610KY-6GXG | [single-be21610ky-6gxg](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-be21610ky-6gxg) | 1 | 29.1 |
-| IK-SW3000G-DP | [single-ik-sw3000g-dp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ik-sw3000g-dp) | 5 | 72.5 |
-| N3000V | [single-n3000v](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-n3000v) | 10 | 137.1 |
+| IK-SW3000G-DP | [single-ik-sw3000g-dp](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-ik-sw3000g-dp) | 6 | 87.1 |
+| N3000V | [single-n3000v](https://github.com/heylumen/jike-firmware-archive/releases/tag/single-n3000v) | 11 | 151.0 |
 
 ## 集客AP_AIROHA_AN756T_WIFI7（4 个型号 / 20 个文件 / 380 MB）
 
